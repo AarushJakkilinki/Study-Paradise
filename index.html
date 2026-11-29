@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>StudyParadise</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="onb"></div>
+<div id="app" class="hide">
+ <aside class="sb card" id="sb"><div class="sbt"><div class="logo" id="lg"></div><span class="sbi"><button id="bs1" onclick="openSearch()" title="Search (Ctrl+K)"></button><button id="bs2" onclick="sbToggle()" title="Collapse sidebar"></button></span></div><div class="nav" id="nav"></div></aside>
+ <main class="mn"><div class="in" id="main"></div></main>
+ <aside class="cp card hide" id="cp"></aside>
+</div>
+<button class="dock hide" id="dock" onclick="togglePanel()" title="Chat with Aero"></button>
+<div class="md hide" id="md" onclick="if(event.target===this)closeM()"></div>
+<div class="ov hide" id="ov"><div><div id="ovl"></div><h2 style="margin-top:12px" id="ovt">Building your study set…</h2><p class="mut" id="ovs">Aero is tailoring it to you</p><button class="ghost" style="margin-top:16px" onclick="cancelAI()">Cancel</button></div></div>
+<script src="app.js"></script></body></html>
